@@ -1,0 +1,132 @@
+:root{
+    --backgroundColor:#F3F7EC;
+    --orange:#E88D67;
+    --lightblue:#006989;
+    --darkblue:#005C78;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.toolBox-Cont{
+    width: 100%;
+    height: 8rem;
+    background-color: crimson;
+    align-items: center;
+    display: flex;
+}
+
+.toolbox_priority_cont{
+    width: 30rem;
+    height: 4rem;
+    background-color: aliceblue;
+    margin-left: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.action_button_cont{
+    width: 10rem;
+    height: 4rem;
+    background-color: aliceblue;
+    margin-left: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    font-size: xx-large;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+.color{
+    width: 5rem;
+    height: 2rem;
+}
+
+.red{
+    background-color: red;
+}
+
+.green{
+    background-color: green;
+}
+
+.blue{
+    background-color: blue;
+}
+
+.black{
+    background-color: black;
+}
+
+.main_cont{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.ticket{
+    height: 25vh;
+    width: 20vw;
+    border: solid gray;
+    background-color: lightgray;
+}
+
+.ticket_color{
+    height: 1rem;
+}
+
+.ticket_id
+{
+    height: 1.5rem;
+    
+}
+.modal_cont{
+    height: 50vh;
+    width: 50vw;
+    position: fixed;
+    left: 50%;
+    top:50%;
+    transform: translate(-50%,-50%);
+    /* initially make modal cont hidden  */
+    display: none;
+    border: 2px solid grey;
+    background: var(--backgroundColor);
+
+}
+
+.textarea_cont{
+    width: 80%;
+    resize: none;
+    border: none;
+    border-right: 2px solid gray;
+    outline: none;
+    font-size: 2rem;
+    padding: 2rem;
+    background-color: var(--backgroundColor);
+}
+
+.priority_color_cont{
+    width: 20%;
+    background-color: var(--backgroundColor);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: antiquewhite;
+}
+
+.priority-color{
+    height: 3rem;
+    width: 5rem;
+}
+
+.active{
+    border: solid yellow;
+}
+
